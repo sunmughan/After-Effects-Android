@@ -87,3 +87,11 @@ Continue implementation phase-by-phase and fix failures without weakening tests.
 
 
 - **M2 XML edge case:** valid processing instructions after the EffectCraft XML root are now accepted as exporter metadata (the parser still rejects extra roots/non-whitespace trailing text). Implementation [4a8b7e63](https://github.com/sunmughan/After-Effects-Android/commit/4a8b7e63bc7fb79989252f270e0825d40271bca0), regression [1f0f38b9](https://github.com/sunmughan/After-Effects-Android/commit/1f0f38b948e711c7a467870ed093af23be0121e5). Exact-head CI #1275 pending.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
